@@ -1,0 +1,119 @@
+:root {
+  --color-default: rgba(205, 210, 220, 0.92);
+  --color-hover: #ffffff;
+
+  /* C7 Green */
+  --c7-green: #2fcf78;
+  --c7-green-dark: #0e6a3f;
+  --panel-bg: rgba(38, 40, 46, 0.92);
+  --panel-border: rgba(255, 255, 255, 0.12);
+  --panel-border-hover: rgba(47, 207, 120, 0.95);
+}
+
+body {
+  visibility: hidden;
+  user-select: none;
+  white-space: nowrap;
+  margin: 0;
+  user-select: none;
+  overflow: hidden;
+}
+
+p {
+  margin: 0;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 40;
+}
+
+#eye {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 14px;
+  height: 14px;
+  display: grid;
+  place-items: center;
+}
+
+#eyeSvg {
+  width: 14px;
+  height: 14px;
+  transition: filter 180ms ease, transform 180ms ease;
+  transform: scale(1);
+}
+
+#eyeSvg .dot-ring {
+  fill: rgba(14, 106, 63, 1);
+  opacity: 0.35;
+  transition: opacity 180ms ease;
+}
+
+#eyeSvg .dot-inner {
+  fill: rgba(47, 207, 120, 1);
+  opacity: 0.35;
+  transition: opacity 180ms ease;
+}
+
+#eyeSvg.eye-hover .dot-ring {
+  opacity: 1;
+}
+
+#eyeSvg.eye-hover .dot-inner {
+  opacity: 1;
+}
+#eyeSvg.eye-hover {
+  filter: drop-shadow(0 0 10px rgba(47, 207, 120, 0.35));
+  transform: scale(1.06);
+}
+
+#options-wrapper {
+  position: absolute;
+  top: 50%;
+  left: calc(50% + 22px);
+  transform: translateY(-50%);
+}
+
+.option-container {
+  color: rgba(255, 255, 255, 0.92);
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+  background: var(--panel-bg);
+  font-size: 12px;
+  line-height: 1.25;
+  margin: 0 0 4px 0;
+  transition: 120ms ease;
+  min-height: 32px;
+  height: auto;
+  width: auto; /* JS will unify widths */
+  max-width: 560px; /* safety cap */
+  border: 1px solid var(--panel-border);
+  border-radius: 0;
+  padding: 7px 10px;
+  box-sizing: border-box;
+}
+
+.option-container:hover {
+  background: rgba(14, 106, 63, 0.95);
+  border-color: var(--panel-border-hover);
+  color: var(--color-hover);
+}
+
+.option-icon {
+  display: none;
+}
+
+.option-label {
+  font-weight: 400;
+  letter-spacing: 0.2px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding: 1px 0;
+  line-height: 1.25;
+}
