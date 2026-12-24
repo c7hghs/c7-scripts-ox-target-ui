@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/c7hghs/c7-scripts-ox-target-ui/archive/refs/heads/main.zip">Download</a> ·
+  <a href="https://github.com/c7hghs/c7-scripts-ox-target-ui/releases/latest">Download</a> ·
   <a href="https://github.com/overextended/ox_target">ox_target</a> ·
   <a href="https://discord.gg/P2xavUdWcn">Discord</a> ·
   <a href="https://store.c7scripts.co.uk">More scripts</a>
@@ -36,7 +36,7 @@ The font and icons are included, so nothing loads from the internet.
 
 You need [ox_target](https://github.com/overextended/ox_target/releases/latest) first. This is only its `web` folder.
 
-1. [Download this repo](https://github.com/c7hghs/c7-scripts-ox-target-ui/archive/refs/heads/main.zip) and unzip it.
+1. [Download the latest release](https://github.com/c7hghs/c7-scripts-ox-target-ui/releases/latest/download/c7-scripts-ox-target-ui.zip) and unzip it.
 2. Move the `web` folder out of your `ox_target` folder and keep it somewhere safe, so you can go back.
 3. Put the `web` folder from this download in its place.
 4. Restart your server.
@@ -47,7 +47,7 @@ Updating ox_target puts its own `web` folder back, so do steps 2 to 4 again afte
 
 ## Versions
 
-Made for ox_target 1.18.1.
+Version 1.0.0 is made for ox_target 1.18.1.
 
 ## Help
 
