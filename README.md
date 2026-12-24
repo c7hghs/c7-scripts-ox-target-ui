@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="docs/banner.png" alt="ox_target UI by C7 Scripts: a free restyle of Overextended's ox_target" width="100%">
+</p>
+
+<p align="center">
   <a href="https://github.com/c7hghs/c7-scripts-ox-target-ui/archive/refs/heads/main.zip">Download</a> ·
   <a href="https://github.com/overextended/ox_target">ox_target</a> ·
   <a href="https://discord.gg/P2xavUdWcn">Discord</a> ·
@@ -12,6 +16,10 @@ A free restyle of the [ox_target](https://github.com/overextended/ox_target) int
 It only changes how ox_target looks. Your other scripts and their options keep working the same way.
 
 ## What changes
+
+<p align="center">
+  <img src="docs/menu.png" alt="The restyled menu: yellow brackets joined by thin lines to six options in four groups, with Open shop highlighted" width="600">
+</p>
 
 | Part | What it looks like now |
 |---|---|
