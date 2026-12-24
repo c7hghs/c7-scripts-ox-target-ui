@@ -51,6 +51,8 @@ export function createOptions(type, data, id, zoneId) {
   option.targetType = type;
   option.targetId = id;
   option.zoneId = zoneId;
+  option.dataset.group = zoneId ? `zone${zoneId}` : type;
+  if (data.openMenu) option.dataset.sub = data.openMenu === 'home' ? 'back' : 'open';
 
   option.addEventListener("click", onClick);
   optionsWrapper.appendChild(option);
